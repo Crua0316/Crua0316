@@ -18,10 +18,10 @@
 
 Soy desarrollador fullstack de Medellín, Colombia con +4 años de experiencia. Me apasiona construir aplicaciones web modernas con interfaces limpias y backends robustos. Siempre aprendiendo, siempre construyendo.
 
-- 🔭 &nbsp;Actualmente trabajando como **Fullstack Developer en Fracttal**
-- 🤖 &nbsp;Construyendo **agentes de IA con LLMs, RAG y MCP**
-- 🚀 &nbsp;Creador de **Lifecycle**, herramienta que automatiza el ciclo completo de desarrollo
-- ☁️ &nbsp;Trabajando con **AWS, Docker, Kubernetes y Helm**
+- 🔭 &nbsp;Desarrollando **proyectos personales** y abierto a nuevas oportunidades
+- 🤖 &nbsp;Explorando **agentes de IA con LLMs, RAG y MCP**
+- 💼 &nbsp;+4 años de experiencia como **Fullstack Developer**
+- ☁️ &nbsp;Experiencia con **AWS, Docker, Kubernetes y Helm**
 - 🌎 &nbsp;Medellín, Colombia
 
 ---
