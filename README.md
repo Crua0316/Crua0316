@@ -4,7 +4,7 @@
 
 # Cristian E. Rua-Giraldo
 
-**Fullstack Software Developer**
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&random=false&width=600&lines=Fullstack+Software+Developer;Angular+%7C+React+%7C+Node.js+%7C+Spring+Boot;DevOps+%7C+AWS+%7C+Docker+%7C+Kubernetes;AI+Agent+Builder+%7C+LLMs+%7C+RAG+%7C+MCP)](https://git.io/typing-svg)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white)](https://portafolio-crua.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cristianrua/)
@@ -16,7 +16,13 @@
 
 ### Hola! 👋
 
-Soy desarrollador fullstack de Medellín, Colombia. Me apasiona construir aplicaciones web modernas con interfaces limpias y backends robustos. Siempre aprendiendo, siempre construyendo.
+Soy desarrollador fullstack de Medellín, Colombia con +4 años de experiencia. Me apasiona construir aplicaciones web modernas con interfaces limpias y backends robustos. Siempre aprendiendo, siempre construyendo.
+
+- 🔭 &nbsp;Actualmente trabajando como **Fullstack Developer en Fracttal**
+- 🤖 &nbsp;Construyendo **agentes de IA con LLMs, RAG y MCP**
+- 🚀 &nbsp;Creador de **Lifecycle**, herramienta que automatiza el ciclo completo de desarrollo
+- ☁️ &nbsp;Trabajando con **AWS, Docker, Kubernetes y Helm**
+- 🌎 &nbsp;Medellín, Colombia
 
 ---
 
@@ -115,6 +121,14 @@ Mi portafolio personal de experiencia profesional, desplegado en Vercel.
 
 ---
 
+### 🏆 &nbsp;GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Crua0316&theme=tokyonight&no-frame=true&no-bg=true&column=7" />
+</div>
+
+---
+
 ### ⚙️ &nbsp;GitHub Analytics
 
 <div align="center">
@@ -128,7 +142,21 @@ Mi portafolio personal de experiencia profesional, desplegado en Vercel.
 
 ---
 
+### 🐍 &nbsp;Contribuciones
+
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Crua0316/Crua0316/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Crua0316/Crua0316/output/github-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/Crua0316/Crua0316/output/github-snake-dark.svg" />
+  </picture>
+</div>
+
+---
+
+<div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=Crua0316&color=70A5FD&style=for-the-badge&label=VISITAS+AL+PERFIL)
 
 📫 &nbsp;**¿Quieres contactarme?** Visita mi [portafolio](https://portafolio-crua.vercel.app/) o encuéntrame en [LinkedIn](https://www.linkedin.com/in/cristianrua/)
 
