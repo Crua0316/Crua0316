@@ -124,7 +124,7 @@ Mi portafolio personal de experiencia profesional, desplegado en Vercel.
 ### 🏆 &nbsp;GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Crua0316&theme=tokyonight&no-frame=true&no-bg=true&column=7" />
+  <img src="https://github-trophies.vercel.app/?username=Crua0316&theme=tokyonight&no-frame=true&no-bg=true&column=7" />
 </div>
 
 ---
